@@ -2,6 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
-    - /bin/cp index.html $DEPLOYPATH
-    - /bin/mkdir -p ${DEPLOYPATH}img
-    - /bin/cp -R img/. ${DEPLOYPATH}img/
+    - /bin/cp index.html favicon.png logo-coral.webp logo-teal.webp logo-cream.webp $DEPLOYPATH
