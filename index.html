@@ -4,15 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plant Creative</title>
-<meta name="robots" content="noindex">
+<meta name="claude:search" content="Plant Creative giriş sayfası: ekran ikiye bölünmüş, solda mavi zemin üzerinde kırmızı Plant Creative logosu, sağda krem zemin üzerinde mavi logo ve Animation Studio yazısı. Kaydırma yok; ziyaretçi iki logodan birini seçer. Bölünmüş ekran açılış sayfası, marka seçimi.">
+<meta name="description" content="Plant Creative — marka kimliği, grafik tasarım, sosyal medya ve web tasarım stüdyosu.">
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;height:100%}
-body{background:#3f7d92;display:grid;place-items:center;overflow:hidden}
-img{width:min(70vw,560px);height:auto;filter:blur(10px);opacity:.9;user-select:none;pointer-events:none}
+/* VOICE: playful, confident studio — chunky letters, soft blobs, plenty of air
+   IDEA: the logo's own drop-shaped blob — every section is a blob of colour that ideas grow out of
+   PICTURE: the coral logo blob, large, on a petrol-blue field with smaller cream and coral blobs drifting around it
+   COLOUR and TYPE: petrol blue #3f7d92 dominant, cream #f6e9c8 support, coral #d45253 accent; Archivo 800/900 headings, Inter body
+   LAYOUT: blue hero with logo, cream service grid, deep-blue project scroller, cream about, blue contact */
+:root{color-scheme:light dark;--bg:light-dark(#fbf5e6,#0f2329);--ink:light-dark(#1d3640,#f3ead3);--soft:light-dark(#53666c,#b3c2c3);--card:light-dark(#ffffff,#173139);--line:light-dark(#eadfc2,#24434c);--blue:#3f7d92;--deep:#2b5a6a;--deeper:#21495a;--cream:#f6e9c8;--coral:#d45253;--coral2:#c2423f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.015em}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--soft)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>try{if(sessionStorage.getItem('pcGeri')){sessionStorage.removeItem('pcGeri');document.documentElement.classList.add('donus')}}catch(e){}</script>
+<style>
+html.donus .half{animation:zeminGel .5s ease-out both}
+html.donus .half img{animation:logoGel .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes zeminGel{from{opacity:.3}to{opacity:1}}
+@keyframes logoGel{from{transform:translateY(35vh);filter:blur(10px);opacity:0}to{transform:none;filter:blur(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){html.donus .half,html.donus .half img{animation:none}}
 </style>
 </head>
 <body>
-<img src="logo-coral.webp" alt="Plant Creative" width="760" height="488">
+
+<style>
+html,body{height:100%;overflow:hidden}
+.split{display:grid;grid-template-columns:1fr 1fr;height:100vh;height:100svh}
+.half{position:relative;display:grid;place-items:center;padding:clamp(24px,5vw,72px);text-decoration:none;overflow:hidden;transition:filter .3s}
+.half.l{background:var(--blue)}
+.half.r{background:var(--cream)}
+.half figure{margin:0;display:grid;justify-items:center;gap:clamp(10px,1.6vw,20px);width:100%}
+.half figcaption{font:800 clamp(20px,2.6vw,34px)/1 Archivo,sans-serif;letter-spacing:.06em;color:var(--blue)}
+.half img{width:min(82%,520px);height:auto;transition:transform .5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 22px 28px #12303a40)}
+.logo-link{display:block;width:min(82%,520px);line-height:0;border-radius:40%}
+.logo-link img{width:100%}
+.logo-link:hover img,.logo-link:focus-visible img{transform:scale(1.05) rotate(-1.5deg)}
+.half.r img:hover{transform:scale(1.05) rotate(-1.5deg)}
+@media(max-width:700px){.split{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.half img{width:min(70%,340px)}.logo-link{width:min(70%,340px)}.logo-link img{width:100%}}
+html,body{background:#3f7d92}
+body.leaving .half{animation:zeminGit .5s ease-in forwards}
+body.leaving .half img{animation:logoGit .5s cubic-bezier(.55,0,.45,1) forwards}
+@keyframes zeminGit{to{opacity:0}}
+@keyframes logoGit{to{transform:translateY(45vh);filter:blur(14px);opacity:0}}
+@media (prefers-reduced-motion:reduce){body.leaving .half,body.leaving .half img{animation:none}}
+</style>
+<section class="split" id="top" aria-label="Giriş">
+  <div class="half l">
+    <a class="logo-link" href="plantcreative.html" aria-label="Plant Creative reklam ajansı sayfası"><img src="logo-coral.webp" alt="Plant Creative" width="760" height="488"></a>
+  </div>
+  <div class="half r">
+    <img src="logo-animation-a.webp" alt="Plant Creative Animation Studio" width="760" height="501">
+  </div>
+</section>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+for(const a of document.querySelectorAll('a.logo-link[href]')){
+  a.addEventListener('click',ev=>{
+    if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)return;
+    ev.preventDefault();
+    try{sessionStorage.setItem('pcGecis','1')}catch(err){}
+    if(reduce){location.href=a.href;return;}
+    document.body.classList.add('leaving');
+    setTimeout(()=>{location.href=a.href},380);
+  });
+}
+}
+</script>
 </body>
 </html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plant Creative · Reklam Ajansı</title>
+<meta name="claude:search" content="Plant Creative adlı kreatif tasarım ajansının tek sayfalık Türkçe web sitesi. Ziyaretçi hizmetleri, örnek projeleri ve ajansı tanıyabilir, iletişim formunu doldurabilir. Petrol mavisi zemin, mercan kırmızısı damla biçimli büyük logo ve krem bölümlerle markanın kendi renklerini kullanır. Ajans sitesi, portfolyo sitesi, açılış sayfası.">
+<meta name="description" content="Plant Creative — marka kimliği, grafik tasarım, sosyal medya ve web tasarım stüdyosu.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful, confident studio — chunky letters, soft blobs, plenty of air
+   IDEA: the logo's own drop-shaped blob — every section is a blob of colour that ideas grow out of
+   PICTURE: the coral logo blob, large, on a petrol-blue field with smaller cream and coral blobs drifting around it
+   COLOUR and TYPE: petrol blue #3f7d92 dominant, cream #f6e9c8 support, coral #d45253 accent; Archivo 800/900 headings, Inter body
+   LAYOUT: blue hero with logo, cream service grid, deep-blue project scroller, cream about, blue contact */
+:root{color-scheme:light dark;--bg:light-dark(#fbf5e6,#0f2329);--ink:light-dark(#1d3640,#f3ead3);--soft:light-dark(#53666c,#b3c2c3);--card:light-dark(#ffffff,#173139);--line:light-dark(#eadfc2,#24434c);--blue:#3f7d92;--deep:#2b5a6a;--deeper:#21495a;--cream:#f6e9c8;--coral:#d45253;--coral2:#c2423f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.015em}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--soft)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>try{if(sessionStorage.getItem('pcGecis')){sessionStorage.removeItem('pcGecis');document.documentElement.classList.add('gecis')}}catch(e){}</script>
+<style>
+html.gecis{background:#3f7d92}
+html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes acil{0%{opacity:.3;filter:blur(8px);transform:translateY(-6%)}100%{opacity:1;filter:blur(0);transform:none}}
+@media (prefers-reduced-motion:reduce){html.gecis body{animation:none}}
+</style>
+</head>
+<body>
+
+
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:var(--blue);color:var(--cream);box-shadow:0 1px 0 #00000018}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.logo{display:block;line-height:0}
+.logo img{height:56px;width:auto}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{background:#ffffff1f}
+.links a.cta{background:var(--coral);color:#fff}
+.links a.cta:hover{background:var(--coral2)}
+@media(max-width:720px){.links a:not(.cta){display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Giriş sayfasına dön"><img src="logo-cream.webp" alt="Plant Creative" width="300" height="193"></a>
+    <nav class="links" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a class="cta" href="#iletisim">İletişime geç</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--blue);color:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;position:relative}
+.hero h1{font-size:clamp(44px,6.6vw,86px);letter-spacing:-.025em;font-weight:900}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36ch;color:#e3eef0;margin:24px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.fill{background:var(--coral);color:#fff}
+.btn.fill:hover{background:var(--coral2)}
+.btn.line{color:var(--cream);border-color:var(--cream)}
+.btn.line:hover{background:#f6e9c81a}
+.stage{position:relative;aspect-ratio:1.25;width:100%}
+.stage .main{position:absolute;inset:8% 2% 8% 4%;width:94%;height:auto;filter:drop-shadow(0 24px 30px #12303a59);animation:float 8s ease-in-out infinite}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:520px;margin:0 auto}}
+</style>
+<section class="band hero" id="ust">
+  <div class="wrap">
+    <div>
+      <h1>Markanızı büyüten reklam ajansı.</h1>
+      <p>Kampanya fikrinden yayına kadar her adımda yanınızdayız: reklam kampanyaları, dijital reklamlar, marka kimliği ve açık hava — hepsi tek bir köklü fikirden.</p>
+      <div class="btns">
+        <a class="btn fill" href="#iletisim">Projenizi anlatın</a>
+        <a class="btn line" href="#projeler">Kampanyalarımızı görün</a>
+      </div>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 500 400" aria-hidden="true">
+        <defs><path id="blob" d="M62 6C100-6 132 14 150 46c22 38 56 96 50 98-3 1-16-28-120-6C36 148 4 130 1 98-2 66 24 18 62 6Z"/></defs>
+        <use href="#blob" transform="translate(-30 250) scale(.9)" fill="#f6e9c8" opacity=".14"/>
+        <use href="#blob" transform="translate(390 10) scale(.55) rotate(20)" fill="#d45253" opacity=".55"/>
+        <use href="#blob" transform="translate(410 300) scale(.42) rotate(-15)" fill="#f6e9c8" opacity=".85"/>
+        <circle cx="60" cy="60" r="9" fill="#f6e9c8"/><circle cx="470" cy="210" r="6" fill="#f6e9c8" opacity=".7"/><circle cx="250" cy="390" r="7" fill="#d45253"/>
+      </svg>
+      <img class="main" src="logo-coral.webp" alt="Plant Creative logosu" width="760" height="488">
+    </div>
+  </div>
+</section>
+
+<style>
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.svc-head p{max-width:46ch;color:var(--soft);margin:0}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s}
+.svc article:hover{transform:translateY(-4px)}
+.svc h3{font-size:22px}
+.svc p{margin:0;color:var(--soft)}
+.svc ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{font-size:13px;padding:4px 10px;border-radius:999px;background:light-dark(#fbe3df,#3a2a2c);color:light-dark(#9e3536,#f2b8b3)}
+.ico{width:54px;height:54px;display:grid;place-items:center;position:relative}
+.ico svg{position:absolute;inset:0}
+</style>
+<section class="band" id="hizmetler">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2>Ne yapıyoruz?</h2>
+      <p>Her kampanya bir tohumla başlar: markanızın sesini bulur, doğru mecrada doğru kişiye ulaştırırız.</p>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--deep);color:var(--cream)}
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.work .note{color:#b9cdd3}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid #f6e9c855;background:transparent;color:var(--cream);font-size:20px;cursor:pointer}
+.arrows button:hover{border-color:var(--cream);background:#f6e9c814}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.proj{flex:0 0 min(84vw,380px);scroll-snap-align:start;background:var(--deeper);border-radius:24px;overflow:hidden}
+.proj svg{display:block;width:100%;height:auto}
+.proj div{padding:20px 22px 24px}
+.proj small{color:#f2a19c;font-weight:600;font-size:13px}
+.proj h3{font-size:22px;margin:6px 0 8px}
+.proj p{margin:0;color:#c9d8dc;font-size:15px}
+</style>
+<section class="band work" id="projeler">
+  <div class="wrap">
+    <div class="work-head">
+      <div>
+        <h2>Seçili kampanyalar</h2>
+        <p class="note">Örnek içerik — kendi projelerinizle değiştirin.</p>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Önceki proje">←</button>
+        <button type="button" id="next" aria-label="Sonraki proje">→</button>
+      </div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Projeler"></div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.about p{font-size:17px;color:var(--soft);margin:0 0 16px;max-width:62ch}
+.about p.lead{font-size:clamp(19px,2vw,23px);color:var(--ink);line-height:1.45}
+.about .badge{margin-top:32px;width:min(100%,360px);height:auto;display:block}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.steps b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:2px}
+.steps span{color:var(--soft);font-size:15px}
+.dot{width:48px;height:48px;border-radius:60% 40% 55% 45%/55% 50% 50% 45%;display:grid;place-items:center;color:#fff;font:800 18px Archivo,sans-serif}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.about .badge{display:none}}
+</style>
+<section class="band about" id="hakkimizda">
+  <div class="wrap">
+    <div>
+      <h2>Küçük bir ajans, köklü fikirler.</h2>
+      <p class="note" style="margin-top:16px">Örnek metin — kendi hikâyenizle değiştirin.</p>
+      <img class="badge" src="logo-teal.webp" alt="" width="760" height="488" loading="lazy">
+    </div>
+    <div>
+      <p class="lead">Plant Creative, markaların doğal biçimde büyümesine inanan bir reklam ajansıdır.</p>
+      <p>İyi reklamın bir bitki gibi olduğunu düşünüyoruz: sağlam köklere, doğru ortama ve sabırlı bir bakıma ihtiyaç duyar. Bu yüzden her kampanyaya sizi ve hedef kitlenizi dinleyerek başlıyor, bir anlık parlamalar yerine markanızı kalıcı olarak büyüten işler üretiyoruz.</p>
+      <ol class="steps">
+        <li><span class="dot" style="background:var(--blue)">1</span><div><b>Tohum</b><span>Markanızı, rakiplerinizi ve hedeflerinizi birlikte keşfediyoruz.</span></div></li>
+        <li><span class="dot" style="background:var(--coral)">2</span><div><b>Filiz</b><span>Konseptler ve ilk taslaklar; geri bildiriminizle şekilleniyor.</span></div></li>
+        <li><span class="dot" style="background:var(--deep)">3</span><div><b>Çiçek</b><span>Son tasarımlar, teslim dosyaları ve kullanım rehberi.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--blue);color:var(--cream)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px)}
+.contact .info{margin-top:24px;display:grid;gap:14px;color:#e3eef0}
+.contact .info a{color:var(--cream);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--coral);font-size:18px}
+form{display:grid;gap:16px;background:var(--deep);padding:clamp(20px,3vw,36px);border-radius:26px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500;color:#eef3f3}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1.5px solid #f6e9c840;background:#ffffff12;color:#fff;width:100%}
+select option{color:#1d3640}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cream)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;min-height:44px;border-radius:999px;border:1.5px solid #f6e9c840;cursor:pointer}
+.chips input{width:auto;min-height:0;accent-color:#d45253}
+.chips label:has(input:checked){border-color:var(--coral);background:#d4525333}
+.msg{display:none;padding:14px 16px;border-radius:12px;background:#f6e9c826;color:var(--cream);font-weight:500}
+.msg.on{display:block}
+.hp{position:absolute;left:-9999px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2>Bir sonraki kampanyanızı birlikte büyütelim.</h2>
+      <p style="color:#e3eef0;font-size:17px;max-width:40ch">Projenizi kısaca anlatın, en geç iki iş günü içinde size dönelim.</p>
+      <div class="info">
+        <div>E-posta<br><a href="mailto:merhaba@plantcreative.net">merhaba@plantcreative.net</a></div>
+        <div>Instagram<br><a href="https://instagram.com/plantcreative">@plantcreative</a></div>
+        <p class="note" style="color:#cfe0e4;margin:0">Örnek iletişim bilgileri — kendi adresinizle değiştirin.</p>
+      </div>
+    </div>
+    <form name="iletisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
+      <input type="hidden" name="form-name" value="iletisim">
+      <p class="hp"><label>Boş bırakın <input name="bot-field"></label></p>
+      <div class="row2">
+        <label>Adınız<input name="ad" id="f-ad" required autocomplete="name"></label>
+        <label>E-posta<input name="eposta" id="f-eposta" type="email" required autocomplete="email"></label>
+      </div>
+      <div>
+        <span style="font-size:14px;font-weight:500;color:#eef3f3;display:block;margin-bottom:8px">İlgilendiğiniz hizmetler</span>
+        <div class="chips">
+          <label><input type="checkbox" name="hizmet" value="Reklam kampanyası">Reklam kampanyası</label>
+          <label><input type="checkbox" name="hizmet" value="Dijital reklam">Dijital reklam</label>
+          <label><input type="checkbox" name="hizmet" value="Marka kimliği">Marka kimliği</label>
+          <label><input type="checkbox" name="hizmet" value="Basılı ve açık hava">Basılı ve açık hava</label>
+        </div>
+      </div>
+      <label>Tahmini bütçe
+        <select name="butce" id="f-butce">
+          <option value="">Seçiniz</option>
+          <option>Henüz belli değil</option>
+          <option>Küçük ölçekli</option>
+          <option>Orta ölçekli</option>
+          <option>Büyük ölçekli</option>
+        </select>
+      </label>
+      <label>Projenizden bahsedin<textarea name="mesaj" id="f-mesaj" required></textarea></label>
+      <button class="btn fill" type="submit" id="send" style="justify-self:start">Mesajı gönder</button>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deeper);color:#b9cdd3;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:24px max(5vw,16px);max-width:none}
+footer img{height:40px;width:auto;display:block}
+footer nav a{color:var(--cream);text-decoration:none;margin-left:16px}
+</style>
+<footer>
+  <div class="wrap">
+    <img src="logo-cream.webp" alt="Plant Creative" width="300" height="193" loading="lazy">
+    <span>© <span id="yr">2026</span> Plant Creative · plantcreative.net</span>
+    <nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="#iletisim">İletişim</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const BLOB='M62 6C100-6 132 14 150 46c22 38 56 96 50 98-3 1-16-28-120-6C36 148 4 130 1 98-2 66 24 18 62 6Z';
+
+const services=[
+  {t:'Reklam kampanyaları',d:'Kampanya fikri, slogan ve kreatif konsept. Markanızın mesajını akılda kalan bir hikâyeye dönüştürürüz.',tags:['Konsept','Slogan','Kampanya planı'],c:'#d45253',i:'<path d="M18 30v-6l14-6v18l-14-6Z" fill="#f6e9c8"/><rect x="34" y="22" width="3" height="10" rx="1.5" fill="#f6e9c8"/>'},
+  {t:'Dijital reklam',d:'Instagram, Meta ve Google reklamları; doğru kitleye hedefleme, bütçe yönetimi ve düzenli raporlama.',tags:['Meta reklamları','Google reklamları','Raporlama'],c:'#3f7d92',i:'<path d="M27 18l9 16H18Z" fill="#f6e9c8"/>'},
+  {t:'Marka kimliği',d:'Logo, renk ve yazı sistemi, marka rehberi. Reklamlarınızın her yerde aynı sesle konuşmasını sağlarız.',tags:['Logo','Kurumsal kimlik','Marka rehberi'],c:'#2b5a6a',i:'<circle cx="27" cy="27" r="7" fill="#f6e9c8"/>'},
+  {t:'Basılı ve açık hava',d:'Afiş, billboard, broşür, katalog ve ambalaj. Sokakta ve rafta göze çarpan, baskıya hazır işler.',tags:['Billboard','Afiş','Broşür'],c:'#d45253',i:'<rect x="17" y="20" width="20" height="13" rx="2" fill="#f6e9c8"/><rect x="25.5" y="33" width="3" height="5" fill="#f6e9c8"/>'}
+];
+document.getElementById('svc').innerHTML=services.map(s=>`<article><div class="ico"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="${BLOB}" transform="translate(1 6) scale(.26)" fill="${s.c}"/>${s.i}</svg></div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ul>${s.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`).join('');
+
+const projects=[
+  {t:'Yeşil Fırın',k:'Reklam kampanyası',d:'Mahalle fırınının yeni ürünü için afiş, radyo spotu ve vitrin kampanyası.',c:['#f6e9c8','#3f7d92','#d45253'],s:'circle'},
+  {t:'Mavi Liman',k:'Dijital reklam',d:'Butik otel için yaz sezonu Meta ve Google reklam kampanyası.',c:['#3f7d92','#f6e9c8','#d45253'],s:'wave'},
+  {t:'Koru Kahve',k:'Marka kimliği',d:'Yeni açılan kahve zinciri için logo, ambalaj ve açılış kampanyası.',c:['#d45253','#f6e9c8','#2b5a6a'],s:'square'},
+  {t:'Atölye 7',k:'Açık hava',d:'Seramik atölyesinin sergisi için şehir içi billboard ve afiş serisi.',c:['#f6e9c8','#d45253','#3f7d92'],s:'tri'}
+];
+const art=p=>{
+  const [a,b,c]=p.c;
+  const shape={
+    circle:`<circle cx="200" cy="130" r="72" fill="${b}"/><circle cx="200" cy="130" r="32" fill="${c}"/>`,
+    wave:`<path d="M0 170c60-40 120 40 200 0s140-40 200 0V260H0Z" fill="${b}"/><circle cx="290" cy="80" r="34" fill="${c}"/>`,
+    square:`<rect x="130" y="60" width="140" height="140" rx="20" fill="${b}" transform="rotate(8 200 130)"/><rect x="175" y="105" width="50" height="50" rx="10" fill="${c}"/>`,
+    tri:`<path d="${BLOB}" transform="translate(95 50) scale(1.05)" fill="${b}"/><circle cx="200" cy="120" r="24" fill="${c}"/>`
+  }[p.s];
+  return `<svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="${a}"/>${shape}</svg>`;
+};
+const track=document.getElementById('track');
+track.innerHTML=projects.map(p=>`<article class="proj">${art(p)}<div><small>${esc(p.k)}</small><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></div></article>`).join('');
+const step=dir=>{const card=track.querySelector('.proj');const w=card?card.getBoundingClientRect().width+20:300;track.scrollBy({left:dir*w,behavior:'smooth'});};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const form=document.getElementById('form'),msg=document.getElementById('msg'),send=document.getElementById('send');
+const live=/plantcreative\.net$|netlify\.app$/.test(location.hostname);
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  msg.className='msg';
+  if(!form.checkValidity()){form.reportValidity();return;}
+  if(!live){
+    msg.textContent='Önizleme modu: form yayındaki sitede (plantcreative.net) çalışacak. Burada mesaj gönderilmedi.';
+    msg.className='msg on';return;
+  }
+  send.disabled=true;send.textContent='Gönderiliyor…';
+  try{
+    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
+    if(!r.ok)throw new Error(r.status);
+    form.reset();msg.textContent='Teşekkürler! Mesajınız bize ulaştı, kısa süre içinde dönüş yapacağız.';
+  }catch(err){
+    msg.textContent='Mesaj gönderilemedi. Lütfen merhaba@plantcreative.net adresine e-posta gönderin.';
+  }
+  msg.className='msg on';send.disabled=false;send.textContent='Mesajı gönder';
+});
+}
+</script>
+<style>
+.geri{position:fixed;left:50%;top:92px;z-index:50;transform:translate(-50%,-40px) scale(.9);opacity:0;background:var(--coral);color:#fff;font:800 17px/1.1 Archivo,Inter,sans-serif;letter-spacing:.01em;padding:14px 24px 14px 18px;border-radius:999px;box-shadow:0 12px 28px #12303a59;pointer-events:none;display:flex;align-items:center;gap:12px;white-space:nowrap;transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .3s}
+.geri.on{transform:translate(-50%,0) scale(1);opacity:1;pointer-events:auto;cursor:pointer}
+.geri.on:hover{background:var(--coral2)}
+.geri .ok{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--coral);display:grid;place-items:center;font-size:20px;font-weight:900;flex:none}
+.geri.on .ok{animation:zipla 1s ease-in-out infinite}
+@keyframes zipla{0%,100%{transform:translateY(3px)}50%{transform:translateY(-5px)}}
+.geri.git{transform:translate(-50%,0) scale(1.08)}
+@media(max-width:480px){.geri{font-size:15px;padding:12px 18px 12px 14px}}
+.perde{position:fixed;left:0;right:0;top:0;height:max(65vh,460px);z-index:45;pointer-events:none;opacity:0;transition:opacity .35s;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);background:linear-gradient(#2b5a6a66,#2b5a6a26);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.perde.on{opacity:1}
+html.gidiyor{background:#3f7d92}
+html.gidiyor body{animation:yukari .5s cubic-bezier(.55,0,.45,1) forwards}
+@keyframes yukari{to{transform:translateY(-70%);filter:blur(14px);opacity:0}}
+@media (prefers-reduced-motion:reduce){html.gidiyor body{animation:none}.geri.on .ok{animation:none}}
+</style>
+<div class="perde" id="perde" aria-hidden="true"></div>
+<div class="geri" id="geri" role="button" aria-label="Giriş sayfasına dön"><span class="ok" aria-hidden="true">↑</span><span id="geriYazi">Girişe dönmek için tekrar yukarı kaydırın</span></div>
+<script>
+{
+const el=document.getElementById('geri'),perde=document.getElementById('perde');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let state=0;              // 0 gizli · 1 uyarı açık · 2 gidiyor
+let acc=0,ready=false,shownAt=0,lastWheel=0,quietT=null,hideT=null;
+const SHOW_AT=90, GO_AT=110, STAY=4000, QUIET=260, MAX_WAIT=1100;
+let topSince=window.scrollY<=0?0:Infinity;
+addEventListener('scroll',()=>{if(window.scrollY<=0){if(topSince===Infinity)topSince=performance.now()}else{topSince=Infinity;hide()}},{passive:true});
+const atTop=()=>window.scrollY<=0&&performance.now()-topSince>300;
+function arm(){clearTimeout(hideT);hideT=setTimeout(hide,STAY);}
+function show(){
+  state=1;acc=0;ready=false;shownAt=performance.now();
+  el.classList.add('on');perde.classList.add('on');el.tabIndex=0;arm();
+}
+function hide(){
+  if(state===2)return;
+  state=0;acc=0;ready=false;el.classList.remove('on');perde.classList.remove('on');clearTimeout(hideT);
+}
+function go(){
+  state=2;clearTimeout(hideT);el.classList.add('git');
+  try{sessionStorage.setItem('pcGeri','1')}catch(e){}
+  if(reduce){location.href='index.html';return;}
+  document.documentElement.classList.add('gidiyor');
+  setTimeout(()=>{location.href='index.html'},380);
+}
+// uyarı açıldıktan sonra: kaydırma kısa bir an durunca (ya da en geç MAX_WAIT sonra) ikinci kaydırma kabul edilir
+el.addEventListener('click',()=>{if(state===1)go()});
+el.addEventListener('keydown',ev=>{if(state===1&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();go()}});
+function makeReady(){if(state===1&&!ready){ready=true;acc=0;}}
+function push(amount){
+  if(state===2)return;
+  if(state===0){acc+=amount;if(acc>=SHOW_AT)show();return;}
+  arm();
+  if(!ready&&performance.now()-shownAt>=MAX_WAIT)makeReady();
+  if(!ready)return;
+  acc+=amount;
+  if(acc>=GO_AT)go();
+}
+addEventListener('wheel',ev=>{
+  lastWheel=performance.now();
+  clearTimeout(quietT);quietT=setTimeout(makeReady,QUIET);
+  if(ev.deltaY>0){if(state===1)hide();else acc=0;return;}
+  if(ev.deltaY===0||!atTop())return;
+  push(Math.min(60,-ev.deltaY));
+},{passive:true});
+let y0=null,lastDy=0;
+addEventListener('touchstart',ev=>{
+  y0=atTop()?ev.touches[0].clientY:null;lastDy=0;
+  if(state===1)makeReady();
+},{passive:true});
+addEventListener('touchmove',ev=>{
+  if(y0===null||state===2)return;
+  const dy=ev.touches[0].clientY-y0;
+  if(dy<=0||!atTop())return;
+  const step=(dy-lastDy)*1.6;lastDy=dy;
+  if(step>0)push(step);
+},{passive:true});
+addEventListener('touchend',()=>{y0=null;if(state===0)acc=0},{passive:true});
+}
+</script>
+</body>
+</html>

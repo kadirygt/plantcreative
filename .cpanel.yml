@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home1/uejnbpte/plantcreative.net/
-    - /bin/cp index.html favicon.png logo-coral.webp logo-teal.webp logo-cream.webp $DEPLOYPATH
+    - /bin/cp index.html plantcreative.html favicon.png logo-coral.webp logo-teal.webp logo-cream.webp logo-animation-a.webp $DEPLOYPATH
