@@ -68,7 +68,7 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 
 <style>
 .hero{background:var(--blue);color:var(--cream);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;position:relative}
 .hero h1{font-size:clamp(44px,6.6vw,86px);letter-spacing:-.025em;font-weight:900}
 .hero p{font-size:clamp(17px,1.6vw,20px);max-width:36ch;color:#e3eef0;margin:24px 0 32px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
@@ -77,11 +77,16 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 .btn.fill:hover{background:var(--coral2)}
 .btn.line{color:var(--cream);border-color:var(--cream)}
 .btn.line:hover{background:#f6e9c81a}
-.stage{position:relative;aspect-ratio:1.25;width:100%}
-.stage .main{position:absolute;inset:8% 2% 8% 4%;width:94%;height:auto;filter:drop-shadow(0 24px 30px #12303a59);animation:float 8s ease-in-out infinite}
-.stage svg{position:absolute;inset:0;width:100%;height:100%}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:520px;margin:0 auto}}
+.stage{position:relative;width:min(100%,540px);aspect-ratio:1;justify-self:center;margin:12px 0}
+.stage>svg{position:absolute;inset:-12%;width:124%;height:124%;pointer-events:none}
+.vframe{position:absolute;inset:0;border-radius:28px;overflow:hidden;background:#f6e9c8;box-shadow:0 0 0 8px #f6e9c8,0 34px 60px #12303a73;transform:rotate(-2deg)}
+.vframe video{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
+.vbtn{position:absolute;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:#1d3640cc;color:#f6e9c8;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(4px)}
+.vbtn:hover{background:var(--coral)}
+.vbtn.ses{right:16px}.vbtn.oyn{right:72px}
+.vbtn svg{width:22px;height:22px}
+.vbtn .on,.vbtn.aktif .off{display:none}.vbtn.aktif .on{display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{width:min(calc(100% - 28px),440px);margin:18px auto 8px}}
 </style>
 <section class="band hero" id="ust">
   <div class="wrap">
@@ -94,14 +99,18 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
       </div>
     </div>
     <div class="stage">
-      <svg viewBox="0 0 500 400" aria-hidden="true">
+      <svg viewBox="0 0 500 500" aria-hidden="true">
         <defs><path id="blob" d="M62 6C100-6 132 14 150 46c22 38 56 96 50 98-3 1-16-28-120-6C36 148 4 130 1 98-2 66 24 18 62 6Z"/></defs>
-        <use href="#blob" transform="translate(-30 250) scale(.9)" fill="#f6e9c8" opacity=".14"/>
-        <use href="#blob" transform="translate(390 10) scale(.55) rotate(20)" fill="#d45253" opacity=".55"/>
-        <use href="#blob" transform="translate(410 300) scale(.42) rotate(-15)" fill="#f6e9c8" opacity=".85"/>
-        <circle cx="60" cy="60" r="9" fill="#f6e9c8"/><circle cx="470" cy="210" r="6" fill="#f6e9c8" opacity=".7"/><circle cx="250" cy="390" r="7" fill="#d45253"/>
+        <use href="#blob" transform="translate(-20 330) scale(.9)" fill="#f6e9c8" opacity=".14"/>
+        <use href="#blob" transform="translate(395 -5) scale(.5) rotate(20)" fill="#d45253" opacity=".7"/>
+        <use href="#blob" transform="translate(405 410) scale(.4) rotate(-15)" fill="#f6e9c8" opacity=".85"/>
+        <circle cx="40" cy="40" r="9" fill="#f6e9c8"/><circle cx="485" cy="250" r="6" fill="#f6e9c8" opacity=".7"/><circle cx="250" cy="492" r="7" fill="#d45253"/>
       </svg>
-      <img class="main" src="logo-coral.webp" alt="Plant Creative logosu" width="760" height="488">
+      <div class="vframe">
+        <video id="tanitim" src="tanitim.mp4" poster="tanitim-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Plant Creative tanıtım videosu"></video>
+        <button class="vbtn oyn" type="button" id="oynat" aria-label="Videoyu durdur"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5l12 7-12 7Z" fill="currentColor"/></svg></button>
+        <button class="vbtn ses" type="button" id="ses" aria-label="Sesi aç"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4Z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4Z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+      </div>
     </div>
   </div>
 </section>
@@ -406,6 +415,19 @@ addEventListener('touchmove',ev=>{
   if(step>0)push(step);
 },{passive:true});
 addEventListener('touchend',()=>{y0=null;if(state===0)acc=0},{passive:true});
+}
+</script>
+<script>
+{
+const v=document.getElementById('tanitim'),ses=document.getElementById('ses'),oyn=document.getElementById('oynat');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();oyn.classList.add('aktif');oyn.setAttribute('aria-label','Videoyu oynat');}
+const sync=()=>{const dur=v.paused;oyn.classList.toggle('aktif',dur);oyn.setAttribute('aria-label',dur?'Videoyu oynat':'Videoyu durdur');ses.classList.toggle('aktif',!v.muted);ses.setAttribute('aria-label',v.muted?'Sesi aç':'Sesi kapat');};
+const toggle=()=>{if(v.paused){v.play().catch(()=>{})}else{v.pause()}};
+oyn.addEventListener('click',toggle);
+v.addEventListener('click',toggle);
+ses.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted&&v.paused)v.play().catch(()=>{});sync();});
+v.addEventListener('play',sync);v.addEventListener('pause',sync);v.addEventListener('volumechange',sync);
+sync();
 }
 </script>
 </body>
