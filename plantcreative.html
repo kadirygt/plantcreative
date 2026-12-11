@@ -86,9 +86,17 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 .vbtn.ses{right:16px}.vbtn.oyn{right:72px}
 .vbtn svg{width:22px;height:22px}
 .vbtn .on,.vbtn.aktif .off{display:none}.vbtn.aktif .on{display:block}
+/* B: buyuk video, az yazi */
+.hero.buyuk .wrap{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+.hero.buyuk .stage{width:min(100%,680px,calc(100vh - 260px));min-width:min(100%,420px)}
+.hero.buyuk h1{font-size:clamp(40px,5.2vw,72px)}
+.hero.buyuk p{display:none}
+.hero.buyuk .btns{margin-top:32px}
+.hero.buyuk .btn.line{display:none}
+@media(max-width:760px){.hero.buyuk .wrap{grid-template-columns:1fr}.hero.buyuk .stage{order:-1;min-width:0;width:min(calc(100% - 28px),560px)}.hero.buyuk h1{text-align:center}.hero.buyuk .btns{justify-content:center}}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{width:min(calc(100% - 28px),440px);margin:18px auto 8px}}
 </style>
-<section class="band hero" id="ust">
+<section class="band hero buyuk" id="ust">
   <div class="wrap">
     <div>
       <h1>Markanızı büyüten reklam ajansı.</h1>
@@ -428,6 +436,7 @@ v.addEventListener('click',toggle);
 ses.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted&&v.paused)v.play().catch(()=>{});sync();});
 v.addEventListener('play',sync);v.addEventListener('pause',sync);v.addEventListener('volumechange',sync);
 sync();
+
 }
 </script>
 </body>
