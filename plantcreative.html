@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plant Creative · Reklam Ajansı</title>
-<meta name="claude:search" content="Plant Creative adlı kreatif tasarım ajansının tek sayfalık Türkçe web sitesi. Ziyaretçi hizmetleri, örnek projeleri ve ajansı tanıyabilir, iletişim formunu doldurabilir. Petrol mavisi zemin, mercan kırmızısı damla biçimli büyük logo ve krem bölümlerle markanın kendi renklerini kullanır. Ajans sitesi, portfolyo sitesi, açılış sayfası.">
+<meta name="claude:search" content="Plant Creative adlı kreatif tasarım ajansının tek sayfalık Türkçe web sitesi. Ziyaretçi hizmetleri, örnek projeleri ve ajansı tanıyabilir. Petrol mavisi zemin, mercan kırmızısı damla biçimli büyük logo ve krem bölümlerle markanın kendi renklerini kullanır. Ajans sitesi, portfolyo sitesi, açılış sayfası.">
 <meta name="description" content="Plant Creative — marka kimliği, grafik tasarım, sosyal medya ve web tasarım stüdyosu.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,7 +61,7 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
       <a href="#hizmetler">Hizmetler</a>
       <a href="#projeler">Projeler</a>
       <a href="#hakkimizda">Hakkımızda</a>
-      <a class="cta" href="#iletisim">İletişime geç</a>
+      <a class="cta" href="mailto:merhaba@plantcreative.net">İletişime geç</a>
     </nav>
   </div>
 </header>
@@ -102,7 +102,7 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
       <h1>Markanızı büyüten reklam ajansı.</h1>
       <p>Kampanya fikrinden yayına kadar her adımda yanınızdayız: reklam kampanyaları, dijital reklamlar, marka kimliği ve açık hava — hepsi tek bir köklü fikirden.</p>
       <div class="btns">
-        <a class="btn fill" href="#iletisim">Projenizi anlatın</a>
+        <a class="btn fill" href="mailto:merhaba@plantcreative.net">Projenizi anlatın</a>
         <a class="btn line" href="#projeler">Kampanyalarımızı görün</a>
       </div>
     </div>
@@ -124,11 +124,32 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 </section>
 
 <style>
-.svc-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.svc-head p{max-width:46ch;color:var(--soft);margin:0}
+#hizmetler.band{padding-top:clamp(32px,4vw,56px);padding-bottom:clamp(32px,4vw,56px)}
+.bar{width:100%;display:flex;align-items:center;gap:20px;padding:22px clamp(20px,3vw,32px);border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:box-shadow .3s,border-color .3s}
+.bar:hover{border-color:var(--coral);box-shadow:0 10px 30px #1d36401a}
+.bar{transition:box-shadow .3s,border-color .3s,transform .35s cubic-bezier(.3,.7,.2,1)}
+.bar:hover{transform:translateY(-3px)}
+.bar:hover .ok{background:var(--coral2)}
+.bar[aria-expanded="false"]:hover .ok svg{animation:okzip 1s ease-in-out infinite}
+@keyframes okzip{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+.bar:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.bar .bt{font-family:Archivo,Inter,sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1.1;font-size:clamp(26px,3.2vw,40px)}
+.bar .alt{color:var(--soft);font-size:15px;font-weight:400;font-family:Inter,system-ui,sans-serif;letter-spacing:0;line-height:1.5;margin-left:auto;max-width:40ch}
+.bar .ok{flex:none;width:48px;height:48px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;transition:transform .45s cubic-bezier(.3,.7,.2,1)}
+.bar .ok svg{width:22px;height:22px}
+.bar[aria-expanded="true"] .ok{transform:rotate(180deg)}
+.acil{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.3,.7,.2,1)}
+.acil.acik{grid-template-rows:1fr}
+.acil>.ic{overflow:hidden;min-height:0}
+.acil .svc{padding-top:16px}
+.acil .svc article{opacity:0;transform:translateY(-14px);transition:opacity .4s,transform .5s cubic-bezier(.3,.7,.2,1)}
+.acil.acik .svc article{opacity:1;transform:none}
+.acil.acik .svc article:nth-child(2){transition-delay:.06s}.acil.acik .svc article:nth-child(3){transition-delay:.12s}.acil.acik .svc article:nth-child(4){transition-delay:.18s}
+.acil.acik .svc article:hover{transform:translateY(-4px);transition-delay:0s}
+@media(max-width:700px){.bar .alt{display:none}.bar .ok{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.acil,.acil .svc article,.bar,.bar .ok{transition:none}.bar:hover{transform:none}.bar .ok svg{animation:none!important}}
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-.svc article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s}
-.svc article:hover{transform:translateY(-4px)}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px}
 .svc h3{font-size:22px}
 .svc p{margin:0;color:var(--soft)}
 .svc ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
@@ -138,11 +159,14 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 </style>
 <section class="band" id="hizmetler">
   <div class="wrap">
-    <div class="svc-head">
-      <h2>Ne yapıyoruz?</h2>
-      <p>Her kampanya bir tohumla başlar: markanızın sesini bulur, doğru mecrada doğru kişiye ulaştırırız.</p>
+    <h2 style="margin:0"><button class="bar" type="button" id="svcBar" aria-expanded="false" aria-controls="svcPanel">
+      <span class="bt">Neler yapıyoruz?</span>
+      <span class="alt">Her kampanya bir tohumla başlar: markanızın sesini bulur, doğru mecrada doğru kişiye ulaştırırız.</span>
+      <span class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </button></h2>
+    <div class="acil" id="svcPanel" inert>
+      <div class="ic"><div class="svc" id="svc"></div></div>
     </div>
-    <div class="svc" id="svc"></div>
   </div>
 </section>
 
@@ -209,70 +233,6 @@ html.gecis body{animation:acil .45s cubic-bezier(.2,.8,.2,1) both}
 </section>
 
 <style>
-.contact{background:var(--blue);color:var(--cream)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px)}
-.contact .info{margin-top:24px;display:grid;gap:14px;color:#e3eef0}
-.contact .info a{color:var(--cream);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--coral);font-size:18px}
-form{display:grid;gap:16px;background:var(--deep);padding:clamp(20px,3vw,36px);border-radius:26px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:500;color:#eef3f3}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1.5px solid #f6e9c840;background:#ffffff12;color:#fff;width:100%}
-select option{color:#1d3640}
-textarea{min-height:130px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cream)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;min-height:44px;border-radius:999px;border:1.5px solid #f6e9c840;cursor:pointer}
-.chips input{width:auto;min-height:0;accent-color:#d45253}
-.chips label:has(input:checked){border-color:var(--coral);background:#d4525333}
-.msg{display:none;padding:14px 16px;border-radius:12px;background:#f6e9c826;color:var(--cream);font-weight:500}
-.msg.on{display:block}
-.hp{position:absolute;left:-9999px}
-@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
-</style>
-<section class="band contact" id="iletisim">
-  <div class="wrap">
-    <div>
-      <h2>Bir sonraki kampanyanızı birlikte büyütelim.</h2>
-      <p style="color:#e3eef0;font-size:17px;max-width:40ch">Projenizi kısaca anlatın, en geç iki iş günü içinde size dönelim.</p>
-      <div class="info">
-        <div>E-posta<br><a href="mailto:merhaba@plantcreative.net">merhaba@plantcreative.net</a></div>
-        <div>Instagram<br><a href="https://instagram.com/plantcreative">@plantcreative</a></div>
-        <p class="note" style="color:#cfe0e4;margin:0">Örnek iletişim bilgileri — kendi adresinizle değiştirin.</p>
-      </div>
-    </div>
-    <form name="iletisim" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
-      <input type="hidden" name="form-name" value="iletisim">
-      <p class="hp"><label>Boş bırakın <input name="bot-field"></label></p>
-      <div class="row2">
-        <label>Adınız<input name="ad" id="f-ad" required autocomplete="name"></label>
-        <label>E-posta<input name="eposta" id="f-eposta" type="email" required autocomplete="email"></label>
-      </div>
-      <div>
-        <span style="font-size:14px;font-weight:500;color:#eef3f3;display:block;margin-bottom:8px">İlgilendiğiniz hizmetler</span>
-        <div class="chips">
-          <label><input type="checkbox" name="hizmet" value="Reklam kampanyası">Reklam kampanyası</label>
-          <label><input type="checkbox" name="hizmet" value="Dijital reklam">Dijital reklam</label>
-          <label><input type="checkbox" name="hizmet" value="Marka kimliği">Marka kimliği</label>
-          <label><input type="checkbox" name="hizmet" value="Basılı ve açık hava">Basılı ve açık hava</label>
-        </div>
-      </div>
-      <label>Tahmini bütçe
-        <select name="butce" id="f-butce">
-          <option value="">Seçiniz</option>
-          <option>Henüz belli değil</option>
-          <option>Küçük ölçekli</option>
-          <option>Orta ölçekli</option>
-          <option>Büyük ölçekli</option>
-        </select>
-      </label>
-      <label>Projenizden bahsedin<textarea name="mesaj" id="f-mesaj" required></textarea></label>
-      <button class="btn fill" type="submit" id="send" style="justify-self:start">Mesajı gönder</button>
-      <div class="msg" id="msg" role="status"></div>
-    </form>
-  </div>
-</section>
-
-<style>
 footer{background:var(--deeper);color:#b9cdd3;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:24px max(5vw,16px);max-width:none}
 footer img{height:40px;width:auto;display:block}
@@ -282,7 +242,7 @@ footer nav a{color:var(--cream);text-decoration:none;margin-left:16px}
   <div class="wrap">
     <img src="logo-cream.webp" alt="Plant Creative" width="300" height="193" loading="lazy">
     <span>© <span id="yr">2026</span> Plant Creative · plantcreative.net</span>
-    <nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="#iletisim">İletişim</a></nav>
+    <nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="mailto:merhaba@plantcreative.net">İletişim</a></nav>
   </div>
 </footer>
 
@@ -324,26 +284,6 @@ track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault()
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 
-const form=document.getElementById('form'),msg=document.getElementById('msg'),send=document.getElementById('send');
-const live=/plantcreative\.net$|netlify\.app$/.test(location.hostname);
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  msg.className='msg';
-  if(!form.checkValidity()){form.reportValidity();return;}
-  if(!live){
-    msg.textContent='Önizleme modu: form yayındaki sitede (plantcreative.net) çalışacak. Burada mesaj gönderilmedi.';
-    msg.className='msg on';return;
-  }
-  send.disabled=true;send.textContent='Gönderiliyor…';
-  try{
-    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
-    if(!r.ok)throw new Error(r.status);
-    form.reset();msg.textContent='Teşekkürler! Mesajınız bize ulaştı, kısa süre içinde dönüş yapacağız.';
-  }catch(err){
-    msg.textContent='Mesaj gönderilemedi. Lütfen merhaba@plantcreative.net adresine e-posta gönderin.';
-  }
-  msg.className='msg on';send.disabled=false;send.textContent='Mesajı gönder';
-});
 }
 </script>
 <style>
@@ -438,6 +378,13 @@ v.addEventListener('play',sync);v.addEventListener('pause',sync);v.addEventListe
 sync();
 
 }
+
+/* Ne yapiyoruz cubugu: tiklayinca asagi kayarak acilir */
+{const bar=document.getElementById('svcBar'),pan=document.getElementById('svcPanel');
+const ac=on=>{bar.setAttribute('aria-expanded',on);pan.classList.toggle('acik',on);pan.inert=!on;};
+bar.addEventListener('click',()=>ac(bar.getAttribute('aria-expanded')!=='true'));
+document.querySelectorAll('a[href="#hizmetler"]').forEach(a=>a.addEventListener('click',()=>ac(true)));
+if(location.hash==='#hizmetler')ac(true);}
 </script>
 </body>
 </html>
